@@ -1,0 +1,5 @@
+Model,Accuracy (%),Macro F1 (%)
+Logistic Regression,54.5,28.06
+Random Forest (Data Professor),53.0,31.76
+Multinomial Naive Bayes,55.0,23.66
+Gemini Flash Lite (Context-Grounded LLM),70.0,68.5

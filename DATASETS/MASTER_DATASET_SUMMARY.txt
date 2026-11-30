@@ -1,0 +1,38 @@
+========================================================================================
+             BIOCLAIM-RAG / BIOHEAL-RAG: MASTER BENCHMARK REPOSITORY
+========================================================================================
+Project Group: 262-038 (UIU CSE FYDP)
+Total Scientific, Clinical & Diagnostic Data Samples: 175,543 Samples across 5 Disciplines
+
+1. [Literature Reasoning] DATASETS/1_PubMedQA/
+   - Description: Expert-annotated research question answering over PubMed abstracts.
+   - Total Samples: 1,000 QA pairs.
+   - Ground Truths: Yes (552), No (338), Maybe (110).
+   - Files: pubmedqa_clean.csv, pubmedqa_clean.json
+
+2. [Scientific Claim Verification] DATASETS/2_SciFact/
+   - Description: Gold-standard scientific claim verification benchmark from AllenAI (EMNLP).
+   - Total Claims: 1,109 claims.
+   - Total Corpus: 5,183 full scientific research abstracts.
+   - Files: scifact_claims.csv, scifact_corpus.csv
+
+3. [Patient-Facing Clinical QA] DATASETS/3_MedQuAD/
+   - Description: Real clinical questions and medical answers curated from NIH and CDC.
+   - Total Samples: 16,407 clinical QA pairs.
+   - Subdomains: Drugs, Diseases, Heritability, Treatment.
+   - Files: medquad_clinical.csv
+
+4. [Physician-Level Board Reasoning] DATASETS/4_MedQA_USMLE/
+   - Description: Complex clinical vignettes from the US Medical Licensing Examination.
+   - Total Samples: 1,273 board-exam questions with 4 diagnostic options.
+   - Files: medqa_usmle_test.csv, medqa_usmle_test.jsonl
+
+5. [Clinical Trial NLI & Safety] DATASETS/5_Clinical_NLI4CT/
+   - Description: SemEval-2024 Task 2 on Safe Biomedical Natural Language Inference for Clinical Trials.
+   - Total Samples: 155,754 clinical entailment pairs over Clinical Trial Reports (CTRs).
+   - Files: clinical_trials_nli.csv, clinical_trials_nli.parquet
+
+========================================================================================
+All datasets are parsed, normalized, cleaned, and stored in standard CSV/JSON/Parquet 
+formats ready for immediate retrieval indexing, model prompting, and evaluation.
+========================================================================================

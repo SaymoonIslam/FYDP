@@ -1,0 +1,15 @@
+=====================================================================
+            DUAL-DATASET BENCHMARK EVALUATION SUMMARY
+=====================================================================
+Model Evaluated: Google Gemini Flash Lite (models/gemini-flash-lite-latest)
+
+1. PubMedQA (Biomedical Research QA - 20 Samples):
+   - Plain LLM Accuracy (Zero-shot, without evidence): 70.0%
+   - Context-Grounded Accuracy (With evidence abstract): 70.0%
+   - Impact of Grounding (RAG Delta): +0.0% improvement
+   - Saved File: results/pubmedqa_20samples_results.csv
+
+2. MedQA USMLE (Physician-Level Clinical vignettes - 20 Samples):
+   - Board Exam Accuracy: 55.0%
+   - Saved File: results/medqa_usmle_20samples_results.csv
+=====================================================================

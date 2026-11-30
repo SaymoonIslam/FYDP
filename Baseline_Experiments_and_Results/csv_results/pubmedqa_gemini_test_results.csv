@@ -1,0 +1,6 @@
+pmid,question,ground_truth,plain_pred,plain_correct,grounded_pred,grounded_correct
+21645374,Do mitochondria play a role in remodelling lace plant leaves during programmed cell death?,yes,yes,True,yes,True
+16418930,Landolt C and snellen e acuity: differences in strabismus amblyopia?,no,yes,False,yes,False
+9488747,"Syncope during bathing in infants, a pediatric form of water-induced urticaria?",yes,no,False,yes,True
+17208539,Are the long-term results of the transanal pull-through equal to those of the transabdominal pull-through?,no,no,True,no,True
+10808977,Can tailored interventions increase mammography use among HMO women?,yes,yes,True,yes,True

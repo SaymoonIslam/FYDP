@@ -1,0 +1,21 @@
+pmid,question,ground_truth,plain_pred,plain_correct,grounded_pred,grounded_correct
+21645374,Do mitochondria play a role in remodelling lace plant leaves during programmed cell death?,yes,yes,True,yes,True
+16418930,Landolt C and snellen e acuity: differences in strabismus amblyopia?,no,yes,False,yes,False
+9488747,"Syncope during bathing in infants, a pediatric form of water-induced urticaria?",yes,no,False,yes,True
+17208539,Are the long-term results of the transanal pull-through equal to those of the transabdominal pull-through?,no,no,True,yes,False
+10808977,Can tailored interventions increase mammography use among HMO women?,yes,yes,True,yes,True
+23831910,Double balloon enteroscopy: is it efficacious and safe in a community setting?,yes,yes,True,yes,True
+26037986,30-Day and 1-year mortality in emergency general surgery laparotomies: an area of concern and need for improvement?,maybe,yes,False,yes,False
+26852225,Is adjustment for reporting heterogeneity necessary in sleep disorders?,no,yes,False,based,False
+17113061,Do mutations causing low HDL-C promote increased carotid intima-media thickness?,no,no,True,no,True
+10966337,A short stay or 23-hour ward in a general and academic children's hospital: are they effective?,yes,yes,True,yes,True
+25432938,Did Chile's traffic law reform push police enforcement?,yes,yes,True,to,False
+18847643,Therapeutic anticoagulation in the trauma patient: is it safe?,no,maybe,False,maybe,False
+18239988,Differentiation of nonalcoholic from alcoholic steatohepatitis: are routine laboratory markers useful?,yes,yes,True,yes,True
+25957366,Prompting Primary Care Providers about Increased Patient Risk As a Result of Family History: Does It Work?,no,yes,False,no,True
+24866606,Do emergency ultrasound fellowship programs impact emergency medicine residents' ultrasound education?,yes,yes,True,yes,True
+26578404,Patient-Controlled Therapy of Breathlessness in Palliative Care: A New Therapeutic Concept for Opioid Administration?,yes,yes,True,yes,True
+11729377,Is there still a need for living-related liver transplantation in children?,yes,yes,True,yes,True
+17096624,Do patterns of knowledge and attitudes exist among unvaccinated seniors?,yes,yes,True,yes,True
+22694248,Is there a model to teach and practice retroperitoneoscopic nephrectomy?,yes,yes,True,yes,True
+22990761,Cardiovascular risk in a rural adult West African population: is resting heart rate also relevant?,yes,yes,True,yes,True
